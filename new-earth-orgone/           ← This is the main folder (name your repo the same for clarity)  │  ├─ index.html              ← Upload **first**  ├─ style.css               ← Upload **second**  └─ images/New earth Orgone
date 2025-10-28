@@ -1,0 +1,13 @@
+new-earth-orgone/           ← This is the main folder (name your repo the same for clarity)
+ │
+ ├─ index.html              ← Upload **first**
+ ├─ style.css               ← Upload **second**
+ └─ images/                 ← Upload **third**
+       ├─ small.png
+       ├─ stillness.png
+       ├─ joy.png
+       ├─ divine.png
+       ├─ purifier.png
+       ├─ galactic.png
+       ├─ large.png
+       └─ seasonal.png
